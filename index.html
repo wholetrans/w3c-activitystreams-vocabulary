@@ -12,7 +12,91 @@
   <link rel="stylesheet" href="./assets/W3C-REC.css">
   <link rel="canonical" href="https://w3c.wholetrans.org/activitystreams-vocabulary/">
   <meta name="generator" content="ReSpec 12.0.6">
-  <script id="initialUserConfig" type="application/json" src="./assets/respec-config.json"></script>
+  <script id="initialUserConfig" type="application/json">
+    {
+      "specStatus": "REC",
+      "prEnd": "2017-05-11",
+      "crEnd": "2017-01-12",
+      "publishDate": "2017-05-23",
+      "license": "w3c-software-doc",
+      "edDraftURI": "http://w3c.github.io/activitystreams/vocabulary/",
+      "testSuiteURI": "https://github.com/w3c/activitystreams/tree/master/test",
+      "implementationReportURI": "https://github.com/w3c/activitystreams/tree/master/implementation-reports",
+      "errata": "https://github.com/w3c/activitystreams/blob/master/ERRATA.md",
+      "shortName": "activitystreams-vocabulary",
+      "editors": [
+        {
+          "name": "James M Snell",
+          "url": "http://jasnell.me",
+          "company": "IBM",
+          "companyUrl": "http://ibm.com",
+          "w3cid": "26988"
+        },
+        {
+          "name": "Evan Prodromou",
+          "url": "https://fuzzy.ai/about",
+          "company": "Fuzzy.ai",
+          "companyUrl": "https://fuzzy.ai",
+          "w3cid": "43626"
+        }
+      ],
+      "additionalCopyrightHolders": [
+        "Activity Streams Working Group",
+        "IBM"
+      ],
+      "maxTocLevel": 2,
+      "previousMaturity": "PR",
+      "previousPublishDate": "2017-04-13",
+      "wg": "Social Web Working Group",
+      "wgURI": "https://www.w3.org/Social/WG",
+      "wgPublicList": "public-socialweb",
+      "wgPatentURI": "https://www.w3.org/2004/01/pp-impl/72531/status",
+      "localBiblio": {
+        "AS1": {
+          "title": "JSON Activity Streams 1.0",
+          "href": "http://activitystrea.ms/specs/json/1.0/",
+          "authors": [
+            "J. Snell",
+            "M. Atkins",
+            "W. Norris",
+            "C. Messina",
+            "M. Wilkinson",
+            "R. Dolin"
+          ],
+          "status": "unofficial",
+          "publisher": "http://activitystrea.ms"
+        }
+      },
+      "otherLinks": [
+        {
+          "key": "Repository",
+          "data": [
+            {
+              "value": "Github",
+              "href": "https://github.com/w3c/activitystreams"
+            },
+            {
+              "value": "Issues",
+              "href": "https://github.com/w3c/activitystreams/issues"
+            },
+            {
+              "value": "Commits",
+              "href": "https://github.com/w3c/activitystreams/commits/master"
+            }
+          ]
+        },
+        {
+          "key": "Test",
+          "data": [
+            {
+              "value": "Validator",
+              "href": "https://as2.rocks/"
+            }
+          ]
+        }
+      ]
+    }
+  </script>
   <script defer src="https://analytics.owu.one/script.js" data-website-id="d0fbc5a4-ddcd-4e89-91e5-06c07082edf7"></script>
 </head>
 <body aria-busy="false" class="h-entry toc-sidebar" id="respecDocument"><p id="toc-nav"><a id="toc-jump" href="https://w3c.wholetrans.org/activitystreams-vocabulary/#toc"><span aria-hidden="true">↑</span> <span>Jump to Table of Contents</span></a><a id="toc-toggle" href="https://w3c.wholetrans.org/activitystreams-vocabulary/#toc"><span aria-hidden="true">←</span> <span>Collapse Sidebar</span></a></p>
@@ -22,7 +106,7 @@
       <dd>本规范的<a href="https://www.w3.org/TR/2017/REC-activitystreams-vocabulary-20170523/">英文版本</a>是其唯一标准版本。其它<a
           href="https://www.w3.org/Translations/#s-activitystreams-vocabulary">翻译版本</a>包括本译文仅供参考。</dd>
       <dd>译者力求翻译准确，但由于专业水平与时间限制，翻译难免出错。</dd>
-      <dd>欢迎通过以下方式提出意见建议:<br/>a. 在<a href="https://github.com/wholetrans/w3c-activitystreams-vocabulary">翻译 Git 存储库</a>创建 Issue。<br/>b. 向 <a
+      <dd>欢迎通过以下方式提出意见建议:<br>a. 在<a href="https://github.com/wholetrans/w3c-activitystreams-vocabulary">翻译 Git 存储库</a>创建 Issue。<br>b. 向 <a
           href="mailto:errata@wholetrans.org">errata@wholetrans.org</a> 发送邮件。</dd>
       <dt>译者:</dt>
       <dd class="p-author h-card vcard"><a class="u-url url p-name fn" href="https://cdn0x12.dev/">cdn0x12</a> @<a
@@ -141,7 +225,7 @@
   </section>
   <nav id="toc">
     <h2 class="introductory" id="table-of-contents" resource="#table-of-contents"><span property="xhv:role" resource="xhv:heading">目录</span></h2>
-    <ol class="toc" role="directory">
+    <ol class="toc">
       <li class="tocline"><a href="https://w3c.wholetrans.org/activitystreams-vocabulary/#introduction" class="tocxref"><span class="secno">1. </span>引言</a>
         <ol class="toc">
           <li class="tocline"><a href="https://w3c.wholetrans.org/activitystreams-vocabulary/#termconventions" class="tocxref"><span class="secno">1.1 </span>约定</a></li>
@@ -7053,9 +7137,9 @@
 
   </section>
 
-  <script type="text/javascript" src="./assets/nanotabs.js">
+  <script src="./assets/nanotabs.js">
   </script>
-  <script type="text/javascript">
+  <script>
     nanotabs(
     {
       c: "cell",
