@@ -1,0 +1,10 @@
+
+/* Style for a "Recommendation" */
+
+@import "base.css";
+@import "wholetrans-w3c.css";
+
+body {
+  background-image: url(REC.svg);
+}
+
